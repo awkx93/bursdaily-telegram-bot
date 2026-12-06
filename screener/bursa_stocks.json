@@ -1831,64 +1831,59 @@
       "name": "0485"
     },
     {
-      "code": "1538",
-      "ticker": "1538.KL",
-      "name": "1538"
+      "code": "0486",
+      "ticker": "0486.KL",
+      "name": "0486"
     },
     {
-      "code": "4405",
-      "ticker": "4405.KL",
-      "name": "4405"
+      "code": "4235",
+      "ticker": "4235.KL",
+      "name": "4235"
     },
     {
-      "code": "5073",
-      "ticker": "5073.KL",
-      "name": "5073"
+      "code": "5101",
+      "ticker": "5101.KL",
+      "name": "5101"
     },
     {
-      "code": "5165",
-      "ticker": "5165.KL",
-      "name": "5165"
+      "code": "5136",
+      "ticker": "5136.KL",
+      "name": "5136"
     },
     {
-      "code": "5258",
-      "ticker": "5258.KL",
-      "name": "5258"
+      "code": "5145",
+      "ticker": "5145.KL",
+      "name": "5145"
     },
     {
-      "code": "6009",
-      "ticker": "6009.KL",
-      "name": "6009"
+      "code": "5207",
+      "ticker": "5207.KL",
+      "name": "5207"
     },
     {
-      "code": "7035",
-      "ticker": "7035.KL",
-      "name": "7035"
+      "code": "5681",
+      "ticker": "5681.KL",
+      "name": "5681"
     },
     {
-      "code": "7084",
-      "ticker": "7084.KL",
-      "name": "7084"
+      "code": "6807",
+      "ticker": "6807.KL",
+      "name": "6807"
     },
     {
-      "code": "7153",
-      "ticker": "7153.KL",
-      "name": "7153"
+      "code": "7081",
+      "ticker": "7081.KL",
+      "name": "7081"
     },
     {
-      "code": "7157",
-      "ticker": "7157.KL",
-      "name": "7157"
+      "code": "7145",
+      "ticker": "7145.KL",
+      "name": "7145"
     },
     {
-      "code": "7197",
-      "ticker": "7197.KL",
-      "name": "7197"
-    },
-    {
-      "code": "7215",
-      "ticker": "7215.KL",
-      "name": "7215"
+      "code": "7149",
+      "ticker": "7149.KL",
+      "name": "7149"
     }
   ]
 }
